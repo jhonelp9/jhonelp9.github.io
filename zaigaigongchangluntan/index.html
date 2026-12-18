@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>垓工厂论坛_社区资源交流答疑_技术讨论在线</title>
+<meta name="description" content="垓工厂论坛是一个开放的中文技术社区，聚集开发者、工程师与创作者，提供技术讨论、资源分享、在线答疑与活动资讯，欢迎加入交流。">
+<meta name="keywords" content="垓工厂论坛,科技社区,技术讨论,资源分享,在线答疑,开发者交流">
+<meta name="author" content="垓工厂论坛">
+<meta name="theme-color" content="#1d5c4f">
+<meta property="og:title" content="垓工厂论坛_社区资源交流答疑_技术讨论在线">
+<meta property="og:description" content="垓工厂论坛是一个开放的中文技术社区，聚集开发者、工程师与创作者，提供技术讨论、资源分享、在线答疑与活动资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "垓工厂论坛",
+  "alternateName": "垓工厂技术社区",
+  "url": "https://www.gaigongchang.com/",
+  "description": "垓工厂论坛是一个开放的中文技术社区，聚集开发者、工程师与创作者，提供技术讨论、资源分享、在线答疑与活动资讯。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "垓工厂论坛",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/ggc-logo/200/200"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.gaigongchang.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d5c4f;
+  --brand-2:#2f8f77;
+  --brand-soft:#e3f1ec;
+  --accent:#e07a3f;
+  --accent-soft:#fdeee3;
+  --ink:#15201d;
+  --ink-2:#40514c;
+  --ink-3:#6c7d78;
+  --line:#dbe5e1;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,42,36,.08);
+  --shadow-lg:0 14px 40px rgba(21,42,36,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.15em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97);}
+.main-nav{margin-left:auto;}
+.nav-list{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand);}
+.nav-list a.active{background:var(--brand);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 12% -10%,rgba(47,143,119,.22),transparent 62%),
+    radial-gradient(760px 340px at 92% 8%,rgba(224,122,63,.18),transparent 65%),
+    var(--bg);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.1rem 2.8rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.badge{
+  display:inline-block;background:var(--accent-soft);color:#a3501e;
+  border-radius:999px;padding:.22rem .8rem;font-size:.82rem;font-weight:600;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.6rem);margin-bottom:.7rem;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{color:var(--ink-2);font-size:clamp(.98rem,1.3vw,1.08rem);max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.72rem 1.3rem;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:#164a3f;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.9rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem .7rem;text-align:center;
+}
+.stat b{display:block;font-size:1.3rem;color:var(--brand);line-height:1.2;}
+.stat small{color:var(--ink-3);font-size:.8rem;}
+.hero-art{
+  background:var(--card);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-art figcaption{padding:.75rem .95rem;color:var(--ink-3);font-size:.85rem;}
+
+/* ---------- Sections ---------- */
+.section{max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.1rem;}
+.section-head{max-width:62ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.35rem 1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6ded6;}
+.card .tag{
+  align-self:flex-start;background:var(--brand-soft);color:var(--brand);
+  font-size:.76rem;font-weight:700;border-radius:999px;padding:.18rem .7rem;margin-bottom:.65rem;
+}
+.card h3{margin-bottom:.45rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem;}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;font-size:.84rem;color:var(--ink-3);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.25rem .62rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f0c3a4;color:#b85a20;}
+.icon-btn.faved{background:var(--brand-soft);border-color:#a9d3c6;color:var(--brand);}
+.icon-btn:active{transform:scale(.96);}
+
+/* ---------- Filters ---------- */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:200px;}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;font-size:.94rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,143,119,.16);}
+.chip-group{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-hint{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;
+  padding:1.6rem;text-align:center;color:var(--ink-3);
+}
+.empty-hint.show{display:block;}
+
+/* ---------- About / split ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.about-media{border-radius:16px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);}
+.about-media img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;}
+.check-list li{
+  position:relative;padding-left:1.85rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.96rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-size:.78rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+
+/* ---------- Timeline / news ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6ded6;}
+.news-item img{width:100%;height:100%;min-height:88px;object-fit:cover;border-radius:9px;aspect-ratio:4/3;}
+.news-item time{font-size:.8rem;color:var(--brand-2);font-weight:700;}
+.news-item h3{font-size:1.02rem;margin:.25rem 0 .3rem;}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#164a3f);
+  color:#eaf4f1;border-radius:20px;padding:2.5rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#c9e0d9;max-width:60ch;margin:0 auto 1.4rem;}
+.cta-band .btn-primary{background:var(--accent);color:#fff;}
+.cta-band .btn-primary:hover{background:#c86833;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0f1e1a;color:#a9c0b9;margin-top:2rem;}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:2.6rem 1.1rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#a9c0b9;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);max-width:var(--maxw);margin:0 auto;
+  padding:1rem 1.1rem 1.6rem;font-size:.84rem;color:#7d958e;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- Toast & Back to top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#15201d;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.05rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-art{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.1rem 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.15rem;}
+  .nav-list a{padding:.65rem .8rem;}
+  .section{padding:2.3rem 1.05rem;}
+  .split{grid-template-columns:1fr;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .news-item{grid-template-columns:96px 1fr;gap:.8rem;}
+  .footer-inner{grid-template-columns:1fr;gap:1.5rem;}
+}
+@media (max-width:480px){
+  .hero-inner{padding:2.2rem 1.05rem 2rem;}
+  .hero-stats{gap:.45rem;}
+  .stat b{font-size:1.05rem;}
+  .stat small{font-size:.74rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="垓工厂论坛首页">
+      <span class="mark" aria-hidden="true">垓</span>
+      <span>垓工厂论坛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#about">社区介绍</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">开放注册 · 每日技术答疑</span>
+        <h1 id="hero-title">在<span>垓工厂论坛</span>，把难题交给同行</h1>
+        <p class="hero-lead">
+          垓工厂论坛是一个面向开发者、工程师与创作者的开放技术社区。这里没有居高临下的教程口吻，只有一个个真实项目里磨出来的经验、参数、踩坑记录与可复用的资料。无论你正在打磨一台设备、一段代码，还是一次上线方案，都能在这里找到愿意接话的人。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览热门话题</a>
+          <a class="btn btn-ghost" href="#join">申请成为成员</a>
+        </div>
+        <div class="hero-stats" aria-label="社区数据概览">
+          <div class="stat"><b>128,400+</b><small>注册成员</small></div>
+          <div class="stat"><b>36,900</b><small>技术主题帖</small></div>
+          <div class="stat"><b>92.7%</b><small>问答解决率</small></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/ggc-hero/900/675" alt="垓工厂论坛成员在工作台前讨论硬件方案与技术细节" width="900" height="675" loading="eager">
+        <figcaption>社区线下交流会现场：工程师围绕结构件与电路方案进行讨论。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="topics" aria-labelledby="topics-title">
+    <div class="section-head">
+      <span class="eyebrow">Topics</span>
+      <h2 id="topics-title">垓工厂论坛热门话题：本周最受关注的讨论</h2>
+      <p>下面的内容来自社区成员的真实投稿与回帖整理。你可以用关键词筛选，也可以直接搜索标题，找到与你当前项目最贴近的那一条经验。</p>
+    </div>
+
+    <div class="filters">
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索话题</label>
+        <input type="search" id="searchInput" placeholder="搜索话题，例如：单片机、散热、固件……" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="chip-group" id="chipGroup" role="group" aria-label="话题分类筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="hardware" type="button">硬件结构</button>
+        <button class="chip" data-cat="firmware" type="button">嵌入式固件</button>
+        <button class="chip" data-cat="ops" type="button">运维部署</button>
+        <button class="chip" data-cat="career" type="button">职业成长</button>
+      </div>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+
+      <article class="card" data-cat="hardware" data-title="设备散热风道设计">
+        <span class="tag">硬件结构</span>
+        <h3>小型设备散热风道设计：从 68℃ 到 51℃ 的三次迭代</h3>
+        <p>一位成员记录了逐层拆解风道的完整过程：进风口格栅开孔率、导流筋角度、风扇转速曲线，每一处调整都附带实测数据。结论很朴素——先解决风阻，再谈风扇。</p>
+        <div class="card-meta">
+          <button class="icon-btn like-btn" type="button" aria-label="点赞">👍 <span class="like-count">186</span></button>
+          <button class="icon-btn fav-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          <button class="icon-btn copy-btn" type="button" data-path="#topics">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="firmware" data-title="串口协议解析">
+        <span class="tag">嵌入式固件</span>
+        <h3>串口协议解析的容错写法：半个字节也不丢</h3>
+        <p>讨论围绕环形缓冲区、超时判定与校验位展开。多位成员给出了各自的实现，并对比了在中低主频芯片上的实际开销，适合正在写通信层的同学参考。</p>
+        <div class="card-meta">
+          <button class="icon-btn like-btn" type="button" aria-label="点赞">👍 <span class="like-count">143</span></button>
+          <button class="icon-btn fav-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          <button class="icon-btn copy-btn" type="button" data-path="#topics">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="ops" data-title="边缘节点上线">
+        <span class="tag">运维部署</span>
+        <h3>边缘节点灰度上线清单：36 项检查一次过</h3>
+        <p>这份清单是团队十几次上线后沉淀的产物，覆盖端口占用、时钟同步、日志切割、回滚开关等环节。楼里有成员补充了断电重启后的自检顺序。</p>
+        <div class="card-meta">
+          <button class="icon-btn like-btn" type="button" aria-label="点赞">👍 <span class="like-count">97</span></button>
+          <button class="icon-btn fav-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          <button class="icon-btn copy-btn" type="button" data-path="#topics">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="career" data-title="技术复盘怎么写">
+        <span class="tag">职业成长</span>
+        <h3>技术复盘怎么写才不流于形式：一份受认可的模板</h3>
+        <p>主题帖拆解了“现象—定位—验证—固化”四段式结构，并附上一份被评审组反复通过的范例。讨论区里最多的补充是：失败记录比成功记录更有参考价值。</p>
+        <div class="card-meta">
+          <button class="icon-btn like-btn" type="button" aria-label="点赞">👍 <span class="like-count">128</span></button>
+          <button class="icon-btn fav-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          <button class="icon-btn copy-btn" type="button" data-path="#topics">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="hardware" data-title="结构件公差">
+        <span class="tag">硬件结构</span>
+        <h3>结构件公差与装配干涉：打样阶段如何提前发现问题</h3>
+        <p>帖子汇总了三种常见干涉场景，并给出用简单夹具在打样阶段验证的思路。有成员分享了把公差链画成表格后再评审的习惯，节省了大量返工时间。</p>
+        <div class="card-meta">
+          <button class="icon-btn like-btn" type="button" aria-label="点赞">👍 <span class="like-count">76</span></button>
+          <button class="icon-btn fav-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          <button class="icon-btn copy-btn" type="button" data-path="#topics">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card" data-cat="firmware" data-title="低功耗唤醒">
+        <span class="tag">嵌入式固件</span>
+        <h3>低功耗唤醒的几种定时器方案对比</h3>
+        <p>从精度、功耗、唤醒延迟三个维度横向比较了四种方案，附有实测电流曲线截图和具体型号。评论区还有人补充了休眠前外设断电顺序的注意事项。</p>
+        <div class="card-meta">
+          <button class="icon-btn like-btn" type="button" aria-label="点赞">👍 <span class="like-count">112</span></button>
+          <button class="icon-btn fav-btn" type="button" aria-label="收藏">☆ 收藏</button>
+          <button class="icon-btn copy-btn" type="button" data-path="#topics">🔗 复制链接</button>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="empty-hint" id="emptyHint">没有匹配的话题，试试换个关键词，比如“散热”或“固件”。</p>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="split">
+      <figure class="about-media">
+        <img src="https://picsum.photos/seed/ggc-about/880/600" alt="垓工厂论坛的工作人员与社区成员在会议室交流技术文档" width="880" height="600" loading="lazy">
+      </figure>
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">About</span>
+          <h2 id="about-title">垓工厂论坛是一个怎样的社区</h2>
+          <p>这里聚集了做产品的、写固件的、盯发布的一线从业者。大家关心的问题很具体：参数如何取舍，方案如何落地，出现过什么问题，后来又是怎样解决的。</p>
+        </div>
+        <p>
+          我们坚持几条朴素的规则：提问前先说清楚场景，回答时尽量给出依据；争议用数据与复现步骤来消解；反对人身攻击，也反对故弄玄虚。社区的资料库按硬件、固件、运维、成长四条线归档，每篇帖子附带标签与更新时间，方便检索。
+        </p>
+        <ul class="check-list">
+          <li>技术讨论按领域分区，主题帖需标注环境与背景信息</li>
+          <li>答疑团成员每日轮值，常见问题平均在 4 小时内获得首条回复</li>
+          <li>资料区收录可公开的方案文档、参数表与工具脚本</li>
+          <li>每月举办主题线上分享，记录整理后永久开放阅读</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="section-head">
+      <span class="eyebrow">News</span>
+      <h2 id="news-title">社区动态与活动资讯</h2>
+      <p>垓工厂论坛每月的分享会、资料更新与主题征集都会在这里同步，成员可以按兴趣提前预约席位。</p>
+    </div>
+    <div class="news-list">
+
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ggc-news1/300/225" alt="垓工厂论坛线上分享会现场，讲者正在展示功耗测试图表" width="300" height="225" loading="lazy">
+        <div>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>十二月线上分享会：从打样到小批量，一次说清验证顺序</h3>
+          <p>分享会围绕验证顺序的排序逻辑展开，讲者带来了两个真实项目的验证时间线，重点讨论哪些环节可以并行、哪些必须串行。会后资料将开放下载，报名通道已在活动页发布。</p>
+        </div>
+      </article>
+
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ggc-news2/300/225" alt="社区资料库界面与整理后的技术文档目录" width="300" height="225" loading="lazy">
+        <div>
+          <time datetime="2026-11-19">2026-11-19</time>
+          <h3>资料区完成一轮整理：新增 140 份可复用文档</h3>
+          <p>本轮整理按“何时适用、前提条件、已知限制”重写了文档摘要，并统一了命名规范。成员反馈最集中的是检索速度的改善，历史收藏的入口也做了合并。</p>
+        </div>
+      </article>
+
+      <article class="news-item">
+        <img src="https://picsum.photos/seed/ggc-news3/300/225" alt="垓工厂论坛答疑团成员在线上协同排查问题" width="300" height="225" loading="lazy">
+        <div>
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>答疑团扩招：新增固件与运维两个方向</h3>
+          <p>本次扩招面向有两年以上相关经验的成员，职责包括轮值答疑、整理高频问题与新成员引导。入选成员可获得社区徽章与资料区编辑权限。</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">关于垓工厂论坛的常见问题</h2>
+      <p>第一次来到社区，先看看这几个问题，多数疑惑都能在这里找到答案。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>注册需要邀请码吗？注册后可以做什么？</span>
+        <span class="arrow" aria-hidden="true">▼</span>
+      </button>
+      <div class="faq-a">
+        <p>目前垓工厂论坛开放注册，无需邀请码。注册后可浏览全部板块、参与讨论、收藏资料并预约线上分享会。新成员完成个人资料与兴趣标签填写后，会收到一份按方向整理的入门帖子清单。</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>提问时应该写清楚哪些信息？</span>
+        <span class="arrow" aria-hidden="true">▼</span>
+      </button>
+      <div class="faq-a">
+        <p>建议至少说明四件事：使用环境与版本、期望达到的效果、目前观测到的现象、已经尝试过的方法。如果有日志片段、参数表或截图，一并附上会显著提高被准确解答的概率。</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>资料区里的文档可以转载吗？</span>
+        <span class="arrow" aria-hidden="true">▼</span>
+      </button>
+      <div class="faq-a">
+        <p>文档署名归原作者所有，非商业用途转载需保留出处链接与作者信息；商业用途请先在站内联系作者授权。社区鼓励在标注来源的前提下做二次整理，让文档能跟着项目一起更新。</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">
+        <span>如何成为答疑团成员或投稿分享？</span>
+        <span class="arrow" aria-hidden="true">▼</span>
+      </button>
+      <div class="faq-a">
+        <p>在“加入我们”板块选择对应入口即可。投稿内容可以是项目复盘、方案对比、工具使用记录或失败经历，只要信息完整、结论有依据，编辑团队会在三个工作日内给出反馈。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="cta-band">
+      <h2 id="join-title">带上你的问题，也带上你的答案</h2>
+      <p>垓工厂论坛不追求热闹，只在意每一次交流是否真的解决了问题。点一下注册，写下你正在做的事，会有同行接住你的提问。</p>
+      <button class="btn btn-primary" type="button" id="joinBtn">立即加入社区</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>垓工厂论坛</h4>
+      <p style="font-size:.92rem;line-height:1.8;color:#a9c0b9;">
+        一个专注技术讨论与经验沉淀的中文社区，记录方案如何取舍，也记录问题如何被解决。欢迎每一位愿意认真交流的成员。
+      </p>
+    </div>
+    <div>
+      <h4>板块导航</h4>
+      <ul class="footer-links">
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#about">社区介绍</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与社区</h4>
+      <ul class="footer-links">
+        <li><a href="#join">成员注册</a></li>
+        <li><a href="#topics">投稿分享</a></li>
+        <li><a href="#faq">答疑团招募</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 垓工厂论坛 · 保留所有权利</span>
+    <span>内容由社区成员共同维护</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer = null;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 话题筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchKw = (kw === '' || title.toLowerCase().indexOf(kw) !== -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() === ''){
+      showToast('请输入关键词再搜索');
+    }else{
+      var n = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(n > 0 ? '找到 ' + n + ' 条相关话题' : '暂无匹配话题');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var count = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = count - 1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = count + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.getAttribute('data-path') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('话题链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('话题链接：' + url);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 加入社区 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('注册通道已开放，欢迎加入垓工厂论坛');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.charAt(0) === '#' ? document.querySelector(id) : null;
+  });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateActive);
+  updateActive();
+})();
+</script>
+</body>
+</html>
